@@ -3,7 +3,7 @@ project:
   title:        "2x1 multiplexer"      # Project title
   author:       "gonzalo zuniga"      # Your name
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description:  ""      # One line description of what your project does
+  description:  "Implementation of a combinational circuit using 2 one-bit signals A and B, and one-bit select Signal S"      # One line description of what your project does
   language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
   clock_hz:     0       # Clock frequency in Hz (or 0 if not applicable)
 
