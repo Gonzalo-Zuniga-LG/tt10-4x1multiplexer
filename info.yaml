@@ -3,7 +3,7 @@ project:
   title:        "2x1 multiplexer"      # Project title
   author:       "gonzalo zuniga"      # Your name
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description:  "Implementation of a combinational circuit using 2 one-bit signals A and B, and one-bit select Signal S"      # One line description of what your project does
+  description:  "A combinational circuit which is implemented using a multiplexer with 2 inputs, an output, and a select line"      # One line description of what your project does
   language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
   clock_hz:     0       # Clock frequency in Hz (or 0 if not applicable)
 
@@ -22,7 +22,7 @@ project:
 # The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
 # This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
 pinout:
-  # Inputs
+   # Inputs
   ui[0]: "A"
   ui[1]: "B"
   ui[2]: "S"
@@ -32,7 +32,8 @@ pinout:
   ui[6]: ""
   ui[7]: ""
 
-  # Outputs
+
+ # Outputs
   uo[0]: "O"
   uo[1]: ""
   uo[2]: ""
@@ -41,6 +42,7 @@ pinout:
   uo[5]: ""
   uo[6]: ""
   uo[7]: ""
+
 
   # Bidirectional pins
   uio[0]: ""
