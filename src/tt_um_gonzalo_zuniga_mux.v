@@ -21,25 +21,24 @@ module tt_um_gonzalo_zuniga_mux (
     wire S = ui_in[2];
     wire O;
 
-    //Logic mux implementation
-    assign O = S ? B : A; //Assign B if S=1, A otherwise
+    assign O = S ? B : A;
 
-    //Assign outputs
+    // Assign outputs
     assign uo_out[0] = O;
     assign uo_out[1] = 1'b0;
-    assign uo_out[2] = 1'b0;
-    assign uo_out[3] = 1'b0;
-    assign uo_out[4] = 1'b0;
-    assign uo_out[5] = 1'b0;
-    assign uo_out[6] = 1'b0;
+    assign uo_out[2] = 1'b0; 
+    assign uo_out[3] = 1'b0; 
+    assign uo_out[4] = 1'b0; 
+    assign uo_out[5] = 1'b0; 
+    assign uo_out[6] = 1'b0; 
     assign uo_out[7] = 1'b0;
-
-  // All output pins must be assigned. If not used, assign to 0.
-  //assign uo_out  = ui_in + uio_in;  // Example: ou_out is the sum of ui_in and uio_in
-  assign uio_out = 0;
-  assign uio_oe  = 0;
+    
+    // All output pins must be assigned. If not used, assign to 0.
+    assign uio_out = 0;
+    assign uio_oe  = 0;
 
   // List all unused inputs to prevent warnings
     wire _unused = &{ena, clk, rst_n, ui_in[7:3], uio_in, 1'b0};
 
 endmodule
+
